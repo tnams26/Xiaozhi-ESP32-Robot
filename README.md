@@ -27,10 +27,15 @@ Make sure your base Xiaozhi project compiles and runs properly before applying t
 * Copy the 2 files from the `FaceEngine` folder into your `main\display` directory.
 * Open `main\CMakeLists.txt` and add the following line to the source list:
 
-```cmake
+~~~cmake
 "display/face_engine.cc"
-* Open main\display\oled_display.cc and paste the code from the Display code.c file.
-* Open main\display\oled_display.h and paste the below line inside the constructor.
-```cmake
+~~~
+
+* Open `main\display\oled_display.cc` and paste the code from the `Display code.c` file.
+* Open `main\display\oled_display.h` and paste the below line inside the class declaration:
+
+~~~cpp
 void SetStatus(const char* status) override;
+~~~
+
 * Flash the firmware.
