@@ -31,7 +31,7 @@ Make sure your base Xiaozhi project compiles and runs properly before applying t
 "display/face_engine.cc"
 ~~~
 
-* Open `main\display\oled_display.cc` and paste the code from the `Display code.c` file.
+* Open `main\display\oled_display.cc` and paste the code from the `oled_display.cc` file.
 * Open `main\display\oled_display.h` and paste the below line inside the class declaration:
 
 ~~~cpp
